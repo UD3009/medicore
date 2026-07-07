@@ -1,0 +1,40 @@
+// Lightweight inline icon set (stroke-based, inherits color via currentColor)
+const S = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' }
+
+export const Icon = {
+  Cross: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 5v14M5 12h14"/></svg>),
+  Calendar: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><rect {...S} x="3" y="4.5" width="18" height="16" rx="2.5"/><path {...S} d="M3 9h18M8 3v3M16 3v3"/></svg>),
+  Heart: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 20s-7-4.35-9.33-8.5C1.1 8.6 2.5 5.5 5.6 5.5c1.8 0 3 1 3.4 1.9C9.4 6.5 10.6 5.5 12.4 5.5"/><path {...S} d="M12 20s7-4.35 9.33-8.5C22.9 8.6 21.5 5.5 18.4 5.5c-1.8 0-3 1-3.4 1.9"/></svg>),
+  Pulse: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M3 12h4l2-6 4 12 2-6h6"/></svg>),
+  Stethoscope: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M5 3v6a4 4 0 0 0 8 0V3"/><path {...S} d="M5 3H3.5M13 3h1.5"/><path {...S} d="M9 17a5 5 0 0 0 10 0v-2"/><circle {...S} cx="19" cy="12" r="2.2"/></svg>),
+  User: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="12" cy="8" r="4"/><path {...S} d="M4 21c0-4 3.6-6.5 8-6.5S20 17 20 21"/></svg>),
+  Users: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="9" cy="8" r="3.3"/><path {...S} d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path {...S} d="M16 5.2A3.3 3.3 0 0 1 16 11M21 20c0-2.6-1.4-4.5-3.6-5.2"/></svg>),
+  Shield: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path {...S} d="M9 12l2 2 4-4"/></svg>),
+  Receipt: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M6 3h12v18l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3L6 21z"/><path {...S} d="M9 8h6M9 12h6M9 16h3"/></svg>),
+  Chart: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M4 4v16h16"/><path {...S} d="M8 15l3-4 3 2 4-6"/></svg>),
+  Pill: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><rect {...S} x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path {...S} d="M8.5 8.5l7 7"/></svg>),
+  Flask: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M9 3h6M10 3v6l-5 8.5A2 2 0 0 0 6.7 21h10.6a2 2 0 0 0 1.7-3.5L14 9V3"/><path {...S} d="M8 15h8"/></svg>),
+  Brain: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 5a3 3 0 0 0-3 3 3 3 0 0 0-2 5.5A3 3 0 0 0 9 18a3 3 0 0 0 3 1.5V5z"/><path {...S} d="M12 5a3 3 0 0 1 3 3 3 3 0 0 1 2 5.5A3 3 0 0 1 15 18a3 3 0 0 1-3 1.5"/></svg>),
+  Bone: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M7 7a2.2 2.2 0 1 0-1.5 3.8L10 15m4-4l4.5-4.5A2.2 2.2 0 1 0 17 4.9"/><path {...S} d="M14 14a2.2 2.2 0 1 1 1.5-.2L11 9"/></svg>),
+  Baby: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="12" cy="7" r="3.5"/><path {...S} d="M9 6.5h.01M15 6.5h.01M10.5 9c1 .7 2 .7 3 0"/><path {...S} d="M12 11v3m-4 0l4 3 4-3"/></svg>),
+  Eye: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle {...S} cx="12" cy="12" r="2.5"/></svg>),
+  Tooth: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 3c-2.5 0-3.5 1.5-6 1.5C4 4.5 4 7 4.5 10c.4 2.4.8 4.5 1.5 7 .5 1.8 1 3 2 3s1.2-2 2-4c.3-.8.7-1.5 2-1.5s1.7.7 2 1.5c.8 2 1 4 2 4s1.5-1.2 2-3c.7-2.5 1.1-4.6 1.5-7C20 7 20 4.5 18 4.5c-2.5 0-3.5-1.5-6-1.5z"/></svg>),
+  Ambulance: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M2 8h11v8H2zM13 11h5l3 3v2h-8z"/><circle {...S} cx="7" cy="18" r="1.8"/><circle {...S} cx="17" cy="18" r="1.8"/><path {...S} d="M6 5.5h2M7 4.5v2"/></svg>),
+  Phone: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M5 4h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>),
+  Pin: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle {...S} cx="12" cy="10" r="2.5"/></svg>),
+  Clock: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="12" cy="12" r="9"/><path {...S} d="M12 7v5l3 2"/></svg>),
+  Check: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M5 12l4.5 4.5L19 7"/></svg>),
+  CheckCircle: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="12" cy="12" r="9"/><path {...S} d="M8 12l2.5 2.5L16 9"/></svg>),
+  Arrow: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M5 12h14M13 6l6 6-6 6"/></svg>),
+  ChevronDown: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M6 9l6 6 6-6"/></svg>),
+  Search: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><circle {...S} cx="11" cy="11" r="7"/><path {...S} d="M20 20l-3.5-3.5"/></svg>),
+  Logout: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path {...S} d="M10 12H3m0 0l3-3m-3 3l3 3"/></svg>),
+  Grid: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><rect {...S} x="3" y="3" width="7" height="7" rx="1.5"/><rect {...S} x="14" y="3" width="7" height="7" rx="1.5"/><rect {...S} x="3" y="14" width="7" height="7" rx="1.5"/><rect {...S} x="14" y="14" width="7" height="7" rx="1.5"/></svg>),
+  Bed: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M3 7v10M3 12h18v5M21 12v-1a3 3 0 0 0-3-3H10v4"/><circle {...S} cx="7" cy="10" r="1.6"/></svg>),
+  Doc: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M6 2h8l4 4v16H6z"/><path {...S} d="M14 2v4h4M9 13h6M9 17h6M9 9h2"/></svg>),
+  Plus: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 5v14M5 12h14"/></svg>),
+  Star: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.9-5.3-2.8-5.3 2.8 1-5.9L3.5 9.7l5.9-.9z"/></svg>),
+  Sparkle: (p) => (<svg viewBox="0 0 24 24" width="1em" height="1em" {...p}><path {...S} d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg>),
+}
+
+export default Icon
